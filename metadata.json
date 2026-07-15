@@ -1,0 +1,6 @@
+{
+  "name": "NewsNova AI",
+  "description": "Smart News. Powered by AI. A premium, modern news platform featuring AI summaries, translation, text-to-speech voice readers, and an intelligent editorial suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
